@@ -790,11 +790,11 @@ http://afarintv.flashmediacast.com:1935/afarinTV/livestream/playlist.m3u8
 #EXTINF:-1 group-title="کوردی منداڵان",Afarin baxche
 http://afarintv2.flashmediacast.com:1935/afarinTV/livestream/playlist.m3u8
 
-#EXTINF:-1 group-title="کوردی منداڵان",rewi u kalasher
-https://live20.bozztv.com/giatv/giatv-znarkids/znarkids/chunks.m3u8
+#EXTINF:-1 group-title="کوردی منداڵان",Toyor Al Janeh
+http://nasa.fwceg.com:80/live/ws16694872/4310086752/361867.ts
 
-#EXTINF:-1 group-title="کوردی منداڵان",Spi kids
-https://live20.bozztv.com/giatv/giatv-spikids4k2025/spikids4k2025/chunks.m3u8
+#EXTINF:-1 group-title="کوردی منداڵان",Karamesh
+http://nasa.fwceg.com:80/live/ws16694872/4310086752/474452.ts
 
 #EXTINF:-1 group-title="کوردی منداڵان",NRT 3 Kids
 http://ottcdn.site/live/MAG68K5PCK/MAGN24G3CK/54114.ts
