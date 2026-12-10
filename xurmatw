@@ -907,11 +907,6 @@ http://sans7.org:88/02095188864772/jsmuKOEvzgSTt0M/2298508
 
 
 
-#EXTINF:-1 tvg-name="الــــوان الــریـاضیة ١" group-title="اهم مباریات الیوم  9/12/2026"
-https://raw.githubusercontent.com/ghooooooooooodfer/my-stream/refs/heads/main/Alwansp3.m3u8
-
-#EXTINF:-1 tvg-name="الــــوان الــریـاضیة ٢" group-title="اهم مباریات الیوم  9/12/2026"
-https://raw.githubusercontent.com/ghooooooooooodfer/my-stream/refs/heads/main/Alwansp2.m3u8
 
 
 
@@ -1014,34 +1009,34 @@ http://line.8kultradnscloud.ru:80/wvc9b3acxh/vvfds8zrv9/2103448
 
 
 #EXTINF:-1 group-title="NM Sports",NM Sport 1 UHD
-http://5ltc2a.2m2h.im:80/aUpLMngyUU9vNGpKT1ZnNmI3TGtoNlRLajByMkszaGpIWHJRN0V4T0Yvdz0
+
 
 #EXTINF:-1 group-title="NM Sports",NM Sport 2 UHD
-http://5ltc2a.2m2h.im:80/aUpLMngyUU9vNGpKT1ZnNmI3TGtoMG43ZmhMK1VKZ1JMN0NjalZ5cWpXdz0
+
 
 #EXTINF:-1 group-title="NM Sports",NM Sport 3 UHD
-http://5ltc2a.2m2h.im:80/aUpLMngyUU9vNGpKT1ZnNmI3TGtoK212NkgzTHFmRUlWK0J0T1V4bmlhZz0
+
 
 #EXTINF:-1 group-title="NM Sports",NM Sport 1 FHD
-http://5ltc2a.2m2h.im:80/aUpLMngyUU9vNGpKT1ZnNmI3TGtoMkphalJYWjQrTHBjcTNGdStoL2NxWT0
+
 
 #EXTINF:-1 group-title="NM Sports",NM Sport 2 FHD
-http://5ltc2a.2m2h.im:80/aUpLMngyUU9vNGpKT1ZnNmI3TGtoL3F6ZGVjTmN2ZjRteEpjdVhEbTg1az0
+
 
 #EXTINF:-1 group-title="NM Sports",NM Sport 3 FHD
-http://5ltc2a.2m2h.im:80/aUpLMngyUU9vNGpKT1ZnNmI3TGtoMWlTRVFqcTJQc2tDdnZER1VqM0dLST0
+
 
 #EXTINF:-1 group-title="NM Sports",NM Sport 4 FHD
-http://5ltc2a.2m2h.im:80/aUpLMngyUU9vNGpKT1ZnNmI3TGtoeFJObzZNVDdoRUlaeHY3ZW9GbW5Eaz0
+
 
 #EXTINF:-1 group-title="NM Sports",NM Sport 5 FHD
-http://5ltc2a.2m2h.im:80/aUpLMngyUU9vNGpKT1ZnNmI3TGtoeDlHc2dQYkZKazlQd1dsV2tSRWU5bz0
+
 
 #EXTINF:-1 group-title="NM Sports",NM Sport 6 FHD
-http://5ltc2a.2m2h.im:80/aUpLMngyUU9vNGpKT1ZnNmI3TGtoeUo4UmtjUVFSaXVGVWtNSW5ZYW8vYz0
+
 
 #EXTINF:-1 group-title="NM Sports",NM Sport 7 FHD
-http://5ltc2a.2m2h.im:80/aUpLMngyUU9vNGpKT1ZnNmI3TGtoN04xUjhyTlV4c09MZXRNZEVqSFNITT0
+
 
 
 
@@ -1050,7 +1045,7 @@ http://5ltc2a.2m2h.im:80/aUpLMngyUU9vNGpKT1ZnNmI3TGtoN04xUjhyTlV4c09MZXRNZEVqSFN
 http://pzrufzfq.wppnn.com:80/ADILOS/5SFAXCNB/1276553
 
 #EXTINF:-1 group-title="ALWAN SPORT 4K+HD+SD",ALWAN SPORT 1 4K²
-http://85417565.cdnmax.pro/W63Z48Y2/56790808/1275560
+
 
 #EXTINF:-1 group-title="ALWAN SPORT 4K+HD+SD",ALWAN SPORT 1 4K³
 http://supmag66.xyz:80/FD2494A19007905/A44284028680035/1339213
@@ -1060,7 +1055,7 @@ http://supmag66.xyz:80/FD2494A19007905/A44284028680035/1339213
 http://pzrufzfq.wppnn.com:80/ADILOS/5SFAXCNB/1276552
 
 #EXTINF:-1 group-title="ALWAN SPORT 4K+HD+SD",ALWAN SPORT 2 4K²
-http://85417565.cdnmax.pro/W63Z48Y2/56790808/1275559
+
 
 #EXTINF:-1 group-title="ALWAN SPORT 4K+HD+SD",ALWAN SPORT 2 4K³
 http://supmag66.xyz:80/FD2494A19007905/A44284028680035/1339214
@@ -1070,7 +1065,7 @@ http://supmag66.xyz:80/FD2494A19007905/A44284028680035/1339214
 http://pzrufzfq.wppnn.com:80/ADILOS/5SFAXCNB/1276551
 
 #EXTINF:-1 group-title="ALWAN SPORT 4K+HD+SD",ALWAN SPORT 3 4K²
-http://85417565.cdnmax.pro/W63Z48Y2/56790808/1275558
+
 
 #EXTINF:-1 group-title="ALWAN SPORT 4K+HD+SD",ALWAN SPORT 3 4K³
 http://supmag66.xyz:80/FD2494A19007905/A44284028680035/1339215
@@ -1080,7 +1075,6 @@ http://supmag66.xyz:80/FD2494A19007905/A44284028680035/1339215
 http://pzrufzfq.wppnn.com:80/ADILOS/5SFAXCNB/1276550
 
 #EXTINF:-1 group-title="ALWAN SPORT 4K+HD+SD",ALWAN SPORT 4 4K²
-http://85417565.cdnmax.pro/W63Z48Y2/56790808/1275557
 
 #EXTINF:-1 group-title="ALWAN SPORT 4K+HD+SD",ALWAN SPORT 4 4K³
 http://supmag66.xyz:80/FD2494A19007905/A44284028680035/1339216
@@ -1090,7 +1084,7 @@ http://supmag66.xyz:80/FD2494A19007905/A44284028680035/1339216
 http://pzrufzfq.wppnn.com:80/ADILOS/5SFAXCNB/1276549
 
 #EXTINF:-1 group-title="ALWAN SPORT 4K+HD+SD",ALWAN SPORT 5 4K²
-http://85417565.cdnmax.pro/W63Z48Y2/56790808/1275556
+
 
 #EXTINF:-1 group-title="ALWAN SPORT 4K+HD+SD",ALWAN SPORT 5 4K³
 http://supmag66.xyz:80/FD2494A19007905/A44284028680035/1339217
@@ -1100,7 +1094,7 @@ http://supmag66.xyz:80/FD2494A19007905/A44284028680035/1339217
 http://pzrufzfq.wppnn.com:80/ADILOS/5SFAXCNB/1276548
 
 #EXTINF:-1 group-title="ALWAN SPORT 4K+HD+SD",ALWAN SPORT 6 4K²
-http://85417565.cdnmax.pro/W63Z48Y2/56790808/1275555
+
 
 #EXTINF:-1 group-title="ALWAN SPORT 4K+HD+SD",ALWAN SPORT 6 4K³
 http://supmag66.xyz:80/FD2494A19007905/A44284028680035/1339218
@@ -1110,7 +1104,7 @@ http://supmag66.xyz:80/FD2494A19007905/A44284028680035/1339218
 http://pzrufzfq.wppnn.com:80/ADILOS/5SFAXCNB/1276547
 
 #EXTINF:-1 group-title="ALWAN SPORT 4K+HD+SD",ALWAN SPORT 7 4K²
-http://85417565.cdnmax.pro/W63Z48Y2/56790808/1275554
+
 
 #EXTINF:-1 group-title="ALWAN SPORT 4K+HD+SD",ALWAN SPORT 7 4K³
 http://supmag66.xyz:80/FD2494A19007905/A44284028680035/1339219
@@ -1120,7 +1114,7 @@ http://supmag66.xyz:80/FD2494A19007905/A44284028680035/1339219
 http://pzrufzfq.wppnn.com:80/ADILOS/5SFAXCNB/1276546
 
 #EXTINF:-1 group-title="ALWAN SPORT 4K+HD+SD",ALWAN SPORT 8 4K²
-http://85417565.cdnmax.pro/W63Z48Y2/56790808/1275553
+
 
 #EXTINF:-1 group-title="ALWAN SPORT 4K+HD+SD",ALWAN SPORT 8 4K³
 http://supmag66.xyz:80/FD2494A19007905/A44284028680035/1339220
@@ -1130,7 +1124,7 @@ http://supmag66.xyz:80/FD2494A19007905/A44284028680035/1339220
 http://pzrufzfq.wppnn.com:80/ADILOS/5SFAXCNB/1276545
 
 #EXTINF:-1 group-title="ALWAN SPORT 4K+HD+SD",ALWAN SPORT 9 4K²
-http://85417565.cdnmax.pro/W63Z48Y2/56790808/1275552
+
 
 #EXTINF:-1 group-title="ALWAN SPORT 4K+HD+SD",ALWAN SPORT 9 4K³
 http://supmag66.xyz:80/FD2494A19007905/A44284028680035/1339221
@@ -1140,7 +1134,7 @@ http://supmag66.xyz:80/FD2494A19007905/A44284028680035/1339221
 http://pzrufzfq.wppnn.com:80/ADILOS/5SFAXCNB/1276544
 
 #EXTINF:-1 group-title="ALWAN SPORT 4K+HD+SD",ALWAN SPORT 10 4K²
-http://85417565.cdnmax.pro/W63Z48Y2/56790808/1275551
+
 
 #EXTINF:-1 group-title="ALWAN SPORT 4K+HD+SD",ALWAN SPORT 10 4K³
 http://supmag66.xyz:80/FD2494A19007905/A44284028680035/1339222
