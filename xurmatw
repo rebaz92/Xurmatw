@@ -933,10 +933,10 @@ http://edge01.cdn.omxx.net/live/ku/ku/unit/falcone_1/index.m3u8
 http://edge01.cdn.omxx.net/live/ku/ku/unit/falcone_2/index.m3u8
 
 #EXTINF:-1 group-title="کوردی وەرزش",Falcon Eye 3 HD
-http://falconeyeiptv.sytes.net:1935/f3/_definst_/f3live/playlist.m3u8
+
 
 #EXTINF:-1 group-title="کوردی وەرزش",Falcon Eye 4 HD
-http://falconeyeiptv.sytes.net:1935/f4/_definst_/f4live/playlist.m3u8
+
 
 #EXTINF:-1 tvg-name=" ASO Sport HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRN4GXkPKlwvwHFEFqK24bgWFv3jlV4tea5qQ4Pm3Na2mPPrRw1ypvTR84D&s=10" group-title="کوردی وەرزش", ASO Sport FHD
 http://asmr4k.world:8080/9555211704/8321157006/1294136
