@@ -138,10 +138,10 @@ http://halabjatv.ddns.net:40/live/halabjatv/playlist.m3u8
 https://ranyatv.avrstream.com/RanyaTV/tracks-v1a1/playlist.m3u8
 #EXTINF:-1 group-title="کوردی ناوخۆیی vip",ONE Plus
 https://183.giatvcdn.com/giatv/giatv-oneplus/oneplus/chunks.m3u8
-#EXTINF:-1 group-title="کوردی ناوخۆیی vip",Zhin Film
-https://183.giatvcdn.com/giatv/giatv-zhintv/zhintv/chunks.m3u8
-#EXTINF:-1 group-title="کوردی ناوخۆیی vip",Animal Box
-https://live20.bozztv.com/giatv/giatv-animalbox/animalbox/chunks.m3u8
+#EXTINF:-1 group-title="کوردی ناوخۆیی vip",Zhin Film ᵒᵗᵗᵖˡᵃʸᵉʳ-ʰᵃˡᵃᵇʲᵃ⁸⁸
+https://183.giatvcdn.com/giatv/giatv-zhin4k/zhin4k/chunks.m3u8
+#EXTINF:-1 group-title="کوردی ناوخۆیی vip",Animal Box ᵒᵗᵗᵖˡᵃʸᵉʳ-ʰᵃˡᵃᵇʲᵃ⁸⁸
+https://183.giatvcdn.com/giatv/giatv-animalbox/animalbox/chunks.m3u8
 #EXTINF:-1 group-title="کوردی ناوخۆیی vip",Kalhur TV
 https://live20.bozztv.com/giatv/giatv-kalhurtv/kalhurtv/chunks.m3u8
 #EXTINF:-1 group-title="کوردی ناوخۆیی vip",Khak TV
@@ -920,13 +920,13 @@ https://raw.githubusercontent.com/ghooooooooooodfer/my-stream/refs/heads/main/Al
 کوردی وەرزش
 ـــــــــــــــــــــــــــــــــــــــــــــــــــــــــ
 #EXTINF:-1 tvg-name=" AVA Sport HD" tvg-logo="https://yt3.googleusercontent.com/0pErwVKHOLL4A2SVdzpTcdC1H7-lE7-5-nqacA38xYF16A1_f247dXYkHS6EiQHkSYlVvA8C0Q=s900-c-k-c0x00ffffff-no-rj" group-title="کوردی وەرزش", AVA Sport HD
-http://asmr4k.world:8080/9555211704/8321157006/1294129
+https://iraq.s.gy/avasports
 
 #EXTINF:-1 tvg-name=" AVA Sport 2 HD" tvg-logo="https://yt3.googleusercontent.com/0pErwVKHOLL4A2SVdzpTcdC1H7-lE7-5-nqacA38xYF16A1_f247dXYkHS6EiQHkSYlVvA8C0Q=s900-c-k-c0x00ffffff-no-rj" group-title="کوردی وەرزش", AVA Sport 2 HD
 http://asmr4k.world:8080/9555211704/8321157006/1294133
 
 #EXTINF:-1 tvg-name=" NRT Sport HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTSl8nHshPX09y2qUBPv6ikuK25rTFP2o3sgWWFwfcNK9T7y4TSTi3IvV4&s=10" group-title="کوردی وەرزش", NRT Sport HD
-http://asmr4k.world:8080/9555211704/8321157006/1294134
+https://iraq.s.gy/nrtsports
 
 #EXTINF:-1 group-title="کوردی وەرزش",BiNER ZAXO
 https://183.giatvcdn.com/ssh101/ssh101/binertvzaxo/playlist.m3u8
