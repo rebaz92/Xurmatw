@@ -830,7 +830,19 @@ https://183.giatvcdn.com/giatv/giatv-onetvnoor/onetvnoor/chunks.m3u8
 https://app-live.org/live/a267c1b3/index.m3u8
 
 #EXTINF:-1 group-title="القرآن الکریم",پێشەنگ قورئان
-http://asmr4k.world:8080/9555211704/8321157006/1294142
+https://stream.forcaroo.com/stream/hls/desktop.m3u8
+
+#EXTINF:-1 group-title="القرآن الکریم",ئایستار قورئان
+https://183.giatvcdn.com/giatv/giatv-istar_halabja88/istar_halabja88/chunks.m3u8
+
+#EXTINF:-1 group-title="القرآن الکریم",دەنگی قورئان
+https://sunnattv.radiosunnat.net/live/dangiquran/index.m3u8
+
+#EXTINF:-1 group-title="القرآن الکریم",ئایستار قورئان
+
+
+#EXTINF:-1 group-title="القرآن الکریم",ئایستار قورئان
+
 
 
 
@@ -908,7 +920,7 @@ http://sans7.org:88/02095188864772/jsmuKOEvzgSTt0M/2298508
 
 
 #EXTINF:-1 tvg-name="الــــوان الــریـاضیة ١ VIP" group-title="اهم مباريات اليوم - مباشر"
-https://raw.githubusercontent.com/ghooooooooooodfer/my-stream/refs/heads/main/Alwansp3.m3u8
+
 
 #EXTINF:-1 tvg-name="بیــن ســـبورت ١ VIP" group-title="برشلونه × ريال سوسيداد - مباشر"
 
