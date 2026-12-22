@@ -784,8 +784,8 @@ http://16k.xyz:2082/AliHassoun/ZSdjeFjncKkY/325911
 --------------------------
 کەناڵی منداڵان
 --------------------------
-#EXTINF:-1 group-title="کوردی منداڵان",Gewher Kids
-https://iptv-link.short.gy/Gewher_Kids.m3u8
+#EXTINF:-1 group-title="کوردی منداڵان",Pelistank
+http://2b2.xyz:8080/598248773616/728126144474/567180
 
 #EXTINF:-1 group-title="کوردی منداڵان",Afarin tv
 http://afarintv.flashmediacast.com:1935/afarinTV/livestream/playlist.m3u8
@@ -800,7 +800,10 @@ http://nasa.fwceg.com:80/live/ws16694872/4310086752/361867.ts
 http://nasa.fwceg.com:80/live/ws16694872/4310086752/474452.ts
 
 #EXTINF:-1 group-title="کوردی منداڵان",NRT 3 Kids
-http://ottcdn.site/live/MAG68K5PCK/MAGN24G3CK/54114.ts
+http://2b2.xyz:8080/598248773616/728126144474/287915
+
+#EXTINF:-1 group-title="کوردی منداڵان",Zarok Kids
+http://2b2.xyz:8080/598248773616/728126144474/567107
 
 #EXTINF:-1 group-title="کوردی منداڵان",ONE Kids
 https://183.giatvcdn.com/giatv/giatv-onekids/onekids/chunks.m3u8
@@ -818,8 +821,7 @@ http://avrstream.com:1935/live/kidcohd/playlist.m3u8
 http://line.turbokijken.com:80/play/live.php?mac=00:1B:79:33:2A:11&stream=638709&extension=ts
 
 #EXTINF:-1 group-title="کوردی منداڵان",Kurdmax Pepule HD
-http://line.turbokijken.com:80/play/live.php?mac=00:1B:79:33:2A:11&stream=638746&extension=ts
-
+http://2b2.xyz:8080/598248773616/728126144474/567164
 
 
 
@@ -841,8 +843,8 @@ https://183.giatvcdn.com/giatv/giatv-istar_halabja88/istar_halabja88/chunks.m3u8
 #EXTINF:-1 group-title="القرآن الکریم",دەنگی قورئان
 https://sunnattv.radiosunnat.net/live/dangiquran/index.m3u8
 
-#EXTINF:-1 group-title="القرآن الکریم",ئایستار قورئان
-
+#EXTINF:-1 group-title="القرآن الکریم",پێشەوا قادر
+http://2b2.xyz:8080/598248773616/728126144474/379513
 
 #EXTINF:-1 group-title="القرآن الکریم",ئایستار قورئان
 
@@ -850,26 +852,34 @@ https://sunnattv.radiosunnat.net/live/dangiquran/index.m3u8
 
 
 #EXTINF:-1 group-title="القرآن الکریم",اسلام صبحي
+http://2b2.xyz:8080/598248773616/728126144474/379514
 
 #EXTINF:-1 group-title="القرآن الکریم",سعد الغامدي
+http://2b2.xyz:8080/598248773616/728126144474/379506
 
 #EXTINF:-1 group-title="القرآن الکریم",عبدالرحمن مسعد
 
-#EXTINF:-1 group-title="القرآن الکریم",علي الحذيفي
+#EXTINF:-1 group-title="القرآن الکریم",ناصر القطامي
+http://2b2.xyz:8080/598248773616/728126144474/379538
 
 #EXTINF:-1 group-title="القرآن الکریم",منصور السالمي
 
 #EXTINF:-1 group-title="القرآن الکریم",هزاع البلوشي
+http://2b2.xyz:8080/598248773616/728126144474/379518
 
 #EXTINF:-1 group-title="القرآن الکریم",أحمد علي العجمي
+http://2b2.xyz:8080/598248773616/728126144474/379505
 
-#EXTINF:-1 group-title="القرآن الکریم",احمد سعود
+#EXTINF:-1 group-title="القرآن الکریم",خالد القحطاني
+http://2b2.xyz:8080/598248773616/728126144474/379531
 
-#EXTINF:-1 group-title="القرآن الکریم",العيون الكوشي
+#EXTINF:-1 group-title="القرآن الکریم",إدریس أبکر
+http://2b2.xyz:8080/598248773616/728126144474/379517
 
 #EXTINF:-1 group-title="القرآن الکریم",خالد عبد الكافي
 
-#EXTINF:-1 group-title="القرآن الکریم",خليفة الطنيجي
+#EXTINF:-1 group-title="القرآن الکریم",عبدالباسط عبدالصمد
+http://2b2.xyz:8080/598248773616/728126144474/379504
 
 #EXTINF:-1 group-title="القرآن الکریم",رعد محمد الكردي
 
@@ -882,6 +892,7 @@ https://sunnattv.radiosunnat.net/live/dangiquran/index.m3u8
 #EXTINF:-1 group-title="القرآن الکریم",سعود الشريم
 
 #EXTINF:-1 group-title="القرآن الکریم",عبد الرحمان السديس
+http://2b2.xyz:8080/598248773616/728126144474/379508
 
 #EXTINF:-1 group-title="القرآن الکریم",عبد الله الخياط
 
@@ -898,14 +909,21 @@ https://sunnattv.radiosunnat.net/live/dangiquran/index.m3u8
 #EXTINF:-1 group-title="القرآن الکریم",ماجد العنزي
 
 #EXTINF:-1 group-title="القرآن الکریم",ماهر المعيقلي
+http://2b2.xyz:8080/598248773616/728126144474/379523
 
 #EXTINF:-1 group-title="القرآن الکریم",محمد جبريل
 
-#EXTINF:-1 group-title="القرآن الکریم",مشاري العفاسي
+#EXTINF:-1 group-title="القرآن الکریم",مشاري العفاسي 1
+http://2b2.xyz:8080/598248773616/728126144474/379525
 
-#EXTINF:-1 group-title="القرآن الکریم",هزاع البلوشى
+#EXTINF:-1 group-title="القرآن الکریم",مشاري العفاسي 2
+http://2b2.xyz:8080/598248773616/728126144474/379502
+
+#EXTINF:-1 group-title="القرآن الکریم",فارس عباد
+http://2b2.xyz:8080/598248773616/728126144474/379512
 
 #EXTINF:-1 group-title="القرآن الکریم",ياسر الدوسري
+http://2b2.xyz:8080/598248773616/728126144474/379515
 
 #EXTINF:-1 group-title="القرآن الکریم",يوسف الدغوش
 
