@@ -991,6 +991,9 @@ http://iptv.nextnet.krd:25461/nextnet/3738/4364
 #EXTINF:-1 group-title="کوردی وەرزش",BiNER ZAXO
 https://183.giatvcdn.com/ssh101/ssh101/binertvzaxo/playlist.m3u8
 
+#EXTINF:-1 group-title="کوردی وەرزش",Goal Sport
+http://45.155.226.147:8085/local/ku/local-Goal-Sport-1-HD-H265/mono.m3u8?md5=wzSkz-2CIyVos9q3OutdGw&expires=1798204368&type=a1&info=127ae241000013a5
+
 #EXTINF:-1 group-title="کوردی وەرزش",Falcon Eye 1 HD
 http://edge01.cdn.omxx.net/live/ku/ku/unit/falcone_1/index.m3u8
 
