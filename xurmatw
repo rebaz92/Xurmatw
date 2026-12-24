@@ -937,17 +937,24 @@ http://2b2.xyz:8080/598248773616/728126144474/379515
 #EXTINF:-1 group-title="دوكومێنتاری",Qallam Geographic
 http://iptv.nextnet.krd:25461/nextnet/3738/4365
 
-#EXTINF:-1 group-title="دۆکومێنتاری",
+#EXTINF:-1 group-title="دۆکومێنتاری",Reng Documentary
+http://iptv.nextnet.krd:25461/nextnet/3738/186
+
+#EXTINF:-1 group-title="دۆکومێنتاری",K24 Documentary
+http://iptv.nextnet.krd:25461/nextnet/3738/4362
+
+#EXTINF:-1 group-title="دۆکومێنتاری",Barin Documentary
+http://103.163.132.13:8085/baghdad/ku/Live-Barin-DOC/mono.m3u8?md5=nVZcdLshZD0MsBf-lyHXNg&expires=1798201942&type=a1&info=127ae241000013a5
+
+#EXTINF:-1 group-title="دۆکومێنتاری",Nat Geo Wild
+http://103.163.132.13:8085/zina/ar-s/Nat-Geo-Wild-Hd/mono.m3u8?md5=Kbb0JpxXwgw9OcED6GOZKg&expires=1798202123&type=a1&info=127ae241000013a5
+
+#EXTINF:-1 group-title="دۆکومێنتاری",Nat Geo Wild TR
+http://154.6.189.161:8085/free1/tr-s/NAT-GEO-Wild-HD/mono.m3u8?md5=kFuF2bfFyJH74IDOCvQuuQ&expires=1798202662&type=a1&info=127ae241000013a5
 
 
-#EXTINF:-1 group-title="دۆکومێنتاری",
-
-
-#EXTINF:-1 group-title="دۆکومێنتاری",
-
-
-#EXTINF:-1 group-title="دۆکومێنتاری",
-
+#EXTINF:-1 group-title="دۆکومێنتاری",National Geographic TR
+http://45.155.226.139:8085/free1/tr-s/NAT-GEO-HD/mono.m3u8?md5=c7xHOSrNml363Oo4DJs25Q&expires=1798202383&type=a1&info=127ae241000013a5
 
 
 
