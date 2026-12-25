@@ -828,6 +828,9 @@ http://2b2.xyz:8080/598248773616/728126144474/567164
 --------------------------
 کەناڵی قورئان
 --------------------------
+#EXTINF:-1 group-title="القرآن الکریم",قورئان تی ڤی
+https://quran-live.rekopalany22.workers.dev/live.m3u8
+
 #EXTINF:-1 group-title="القرآن الکریم",نور القرآن
 https://183.giatvcdn.com/giatv/giatv-onetvnoor/onetvnoor/chunks.m3u8
 
