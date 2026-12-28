@@ -946,8 +946,23 @@ http://iptv.nextnet.krd:25461/nextnet/3738/186
 #EXTINF:-1 group-title="دۆکومێنتاری",K24 Documentary
 http://iptv.nextnet.krd:25461/nextnet/3738/4362
 
+#EXTINF:-1 group-title="دۆکومێنتاری",Astera Documentary
+http://yusfstoreip.ddns.net:25461/11787/2486/166
+
 #EXTINF:-1 group-title="دۆکومێنتاری",Barin Documentary
 http://87.98.145.107/edge/streambarin-doc/chunks.m3u8
+
+#EXTINF:-1 group-title="دۆکومێنتاری",Love Nature
+https://bamus-lovenature-lg.amagi.tv/1080p-cc/index.m3u8
+
+#EXTINF:-1 group-title="دۆکومێنتاری",Nature Scape
+https://lotus.stingray.com/manifest/naturescape-a003-montreal/samsungtvplus/f7ed86a4-b8ac-38e0-a745-710077a95be6/5711200/manifest.m3u8
+
+#EXTINF:-1 group-title="دۆکومێنتاری",Sky Nature
+http://line.tvdsz.cc/play/live.php?mac=A0:BB:3E:7F:CD:D7&stream=1172147&extension=ts
+
+#EXTINF:-1 group-title="دۆکومێنتاری",Persian Docs
+https://scihls.persiana.live/hls/stream.m3u8
 
 #EXTINF:-1 group-title="دۆکومێنتاری",Nat Geo Wild
 
@@ -956,6 +971,20 @@ http://87.98.145.107/edge/streambarin-doc/chunks.m3u8
 
 
 #EXTINF:-1 group-title="دۆکومێنتاری",National Geographic TR
+
+
+#EXTINF:-1 group-title="دۆکومێنتاری",Wild Earth
+https://wildearth-plex.amagi.tv/masterR1080p.m3u8
+
+#EXTINF:-1 group-title="دۆکومێنتاری",Asharq Documentary
+https://svs.itworkscdn.net/asharqdocumentarylive/asharqdocumentary.smil/asharqdocumentarypublish/asharqdocumentary_source/chunks_dvr.m3u8
+
+#EXTINF:-1 group-title="دۆکومێنتاری",Al Jazeera Documentary
+https://live-hls-web-ajd-ll-bp.thehlive.com/AJD/01.m3u8
+
+
+
+
 
 
 
