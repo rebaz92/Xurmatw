@@ -1092,19 +1092,19 @@ http://asmr4k.world:8080/9555211704/8321157006/1294145
 
 
 #EXTINF:-1 tvg-name="Rebaz Sport 1" tvg-logo="https://solosports.b-cdn.net/wp-content/uploads/2018/06/solo_logo.png" group-title="REBAZ SPORTS 4K", Rebaz Sport 1
-http://45.155.226.147:8085/baghdad/live2/Fast1/mono.m3u8?md5=AhIvTmAtvMnlCSChnAfVJg&expires=1798711490&type=a1&info=127ae241000013a5
+http://148.135.207.7:2082/live/00000/00000/310.ts
 
 #EXTINF:-1 tvg-name="Rebaz Sport 2" tvg-logo="https://solosports.b-cdn.net/wp-content/uploads/2018/06/solo_logo.png" group-title="REBAZ SPORTS 4K", Rebaz Sport 2
-http://103.163.132.12:8085/baghdad/live2/Fast2/mono.m3u8?md5=UD13whuX4W2M0oUDe9kyKg&expires=1798723836&type=a1&info=127ae241000013a5
+http://148.135.207.7:2082/live/00000/00000/313.ts
 
 #EXTINF:-1 tvg-name="Rebaz Sport 3" tvg-logo="https://solosports.b-cdn.net/wp-content/uploads/2018/06/solo_logo.png" group-title="REBAZ SPORTS 4K", Rebaz Sport 3
-http://103.163.132.12:8085/baghdad/live2/FAST3/mono.m3u8?md5=SceCoKD9fQsOn6Cuaey61Q&expires=1798711514&type=a1&info=127ae241000013a5
+http://148.135.207.7:2082/live/00000/00000/317.ts
 
 #EXTINF:-1 tvg-name="Rebaz Sport 4" tvg-logo="https://solosports.b-cdn.net/wp-content/uploads/2018/06/solo_logo.png" group-title="REBAZ SPORTS 4K", Rebaz Sport 4
-http://45.155.226.133:8085/baghdad/live2/Fast4/mono.m3u8?md5=WT1_ZsI0Zkc9vDHjw7RWXw&expires=1798711709&type=a1&info=127ae241000013a5
+http://148.135.207.7:2082/live/00000/00000/321.ts
 
 #EXTINF:-1 tvg-name="Rebaz Sport 5" tvg-logo="https://solosports.b-cdn.net/wp-content/uploads/2018/06/solo_logo.png" group-title="REBAZ SPORTS 4K", Rebaz Sport 5
-http://45.155.226.133:8085/baghdad/live2/Fast5/mono.m3u8?md5=IcLcqPZvwRtA-tCz5AQa-A&expires=1798711528&type=a1&info=127ae241000013a5
+http://148.135.207.7:2082/live/00000/00000/325.ts
 
 #EXTINF:-1 tvg-name="Rebaz WWE" tvg-logo="https://solosports.b-cdn.net/wp-content/uploads/2018/06/solo_logo.png" group-title="REBAZ SPORTS 4K", Rebaz WWE
 http://mhiptv.com:8080/live/hk030/6985423976/288276.ts
