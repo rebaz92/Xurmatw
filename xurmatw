@@ -992,8 +992,7 @@ https://live-hls-web-ajd-ll-bp.thehlive.com/AJD/01.m3u8
 
 
 #EXTINF:-1 tvg-name="جدول اهم مباريات اليوم" group-title="جدول اهم مباريات اليوم"
-http://sans7.org:88/02095188864772/jsmuKOEvzgSTt0M/2298508
-
+http://148.135.207.7:2082/live/00000/00000/1.ts
 
 
 #EXTINF:-1 tvg-name="الــــوان الــریـاضیة ١ VIP" group-title="اهم مباريات اليوم - مباشر"
@@ -1287,55 +1286,55 @@ http://2b2.xyz:8080/598248773616/728126144474/583621
 
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 1 4K¹
-http://199.115.193.116.nip.io/live/3143047387607546/7791912648/12407.ts
+http://148.135.207.7:2082/live/00000/00000/3.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 1 4K²
 
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 2 4K¹
-http://199.115.193.116.nip.io/live/3143047387607546/7791912648/12408.ts
+http://148.135.207.7:2082/live/00000/00000/6.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 2 4K²
 
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 3 4K¹
-http://199.115.193.116.nip.io/live/3143047387607546/7791912648/12409.ts
+http://148.135.207.7:2082/live/00000/00000/9.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 3 4K²
 
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 4 4K¹
-http://199.115.193.116.nip.io/live/3143047387607546/7791912648/12410.ts
+http://148.135.207.7:2082/live/00000/00000/12.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 4 4K²
 
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 5 4K¹
-http://199.115.193.116.nip.io/live/3143047387607546/7791912648/12411.ts
+http://148.135.207.7:2082/live/00000/00000/15.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 5 4K²
 
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 6 4K¹
-http://199.115.193.116.nip.io/live/3143047387607546/7791912648/12412.ts
+http://148.135.207.7:2082/live/00000/00000/18.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 6 4K²
 
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 7 4K¹
-http://199.115.193.116.nip.io/live/3143047387607546/7791912648/12413.ts
+http://148.135.207.7:2082/live/00000/00000/21.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 7 4K²
 
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 8 4K¹
-http://199.115.193.116.nip.io/live/3143047387607546/7791912648/12414.ts
+http://148.135.207.7:2082/live/00000/00000/24.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 8 4K²
 
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 9 4K¹
-http://199.115.193.116.nip.io/live/3143047387607546/7791912648/12415.ts
+http://148.135.207.7:2082/live/00000/00000/27.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 9 4K²
 
