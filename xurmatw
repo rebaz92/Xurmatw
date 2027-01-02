@@ -1008,7 +1008,7 @@ https://live-hls-web-ajd-ll-bp.thehlive.com/AJD/01.m3u8
 
 
 #EXTINF:-1 tvg-name="جدول اهم مباريات اليوم" group-title="جدول اهم مباريات اليوم"
-http://148.135.207.7:2082/live/00000/00000/1.ts
+http://148.135.207.7:2082/live/ksomak/ksomk/1.ts
 
 
 #EXTINF:-1 tvg-name="الــــوان الــریـاضیة ١ VIP" group-title="اهم مباريات اليوم - مباشر"
@@ -1302,55 +1302,55 @@ http://pzrufzfq.wppnn.com/ADILOS/5SFAXCNB/1276544
 
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 1 4K¹
-http://148.135.207.7:2082/live/00000/00000/3.ts
+http://148.135.207.7:2082/live/ksomak/ksomk/3.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 1 4K²
 http://ultra-vip.net:8080/live/15630Tef0904/nyD5Z6d/413657.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 2 4K¹
-http://148.135.207.7:2082/live/00000/00000/6.ts
+http://148.135.207.7:2082/live/ksomak/ksomk/6.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 2 4K²
 http://ultra-vip.net:8080/live/15630Tef0904/nyD5Z6d/413658.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 3 4K¹
-http://148.135.207.7:2082/live/00000/00000/9.ts
+http://148.135.207.7:2082/live/ksomak/ksomk/9.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 3 4K²
 http://ultra-vip.net:8080/live/15630Tef0904/nyD5Z6d/413660.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 4 4K¹
-http://148.135.207.7:2082/live/00000/00000/12.ts
+http://148.135.207.7:2082/live/ksomak/ksomk/12.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 4 4K²
 http://ultra-vip.net:8080/live/15630Tef0904/nyD5Z6d/413661.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 5 4K¹
-http://148.135.207.7:2082/live/00000/00000/15.ts
+http://148.135.207.7:2082/live/ksomak/ksomk/15.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 5 4K²
 http://ultra-vip.net:8080/live/15630Tef0904/nyD5Z6d/413662.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 6 4K¹
-http://148.135.207.7:2082/live/00000/00000/18.ts
+http://148.135.207.7:2082/live/ksomak/ksomk/18.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 6 4K²
 http://ultra-vip.net:8080/live/15630Tef0904/nyD5Z6d/413663.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 7 4K¹
-http://148.135.207.7:2082/live/00000/00000/21.ts
+http://148.135.207.7:2082/live/ksomak/ksomk/21.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 7 4K²
 http://ultra-vip.net:8080/live/15630Tef0904/nyD5Z6d/413664.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 8 4K¹
-http://148.135.207.7:2082/live/00000/00000/24.ts
+http://148.135.207.7:2082/live/ksomak/ksomk/24.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 8 4K²
 http://ultra-vip.net:8080/live/15630Tef0904/nyD5Z6d/413665.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 9 4K¹
-http://148.135.207.7:2082/live/00000/00000/27.ts
+http://148.135.207.7:2082/live/ksomak/ksomk/27.ts
 
 #EXTINF:-1 group-title="beIN Sports 4K",beIN Sports 9 4K²
 http://ultra-vip.net:8080/live/15630Tef0904/nyD5Z6d/413666.ts
